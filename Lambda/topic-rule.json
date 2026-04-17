@@ -1,0 +1,12 @@
+{
+  "sql": "SELECT * FROM 'agri/sensors'",
+  "awsIotSqlVersion": "2016-03-23",
+  "ruleDisabled": false,
+  "actions": [
+    {
+      "lambda": {
+        "functionArn": "arn:aws:lambda:ap-south-1:342593763434:function:iot-agri-transform"
+      }
+    }
+  ]
+}

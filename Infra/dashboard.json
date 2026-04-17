@@ -1,0 +1,18 @@
+{
+  "widgets": [
+    {
+      "type": "metric",
+      "x": 0, "y": 0, "width": 12, "height": 6,
+      "properties": {
+        "metrics": [
+          [ "Agri/IoT", "SoilMoisture", "deviceId", "agri-sim-001" ],
+          [ ".", "TemperatureC", ".", "." ],
+          [ ".", "Humidity", ".", "." ]
+        ],
+        "stat": "Average",
+        "region": "ap-south-1",
+        "title": "Agri IoT Metrics (sim-001)"
+      }
+    }
+  ]
+}

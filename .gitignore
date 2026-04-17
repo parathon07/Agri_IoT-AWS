@@ -1,0 +1,32 @@
+# ========================================
+#  AWS IoT Smart Agriculture — .gitignore
+# ========================================
+
+# ---- Secrets & Credentials ----
+iot-agri-user_accessKeys.csv
+*.key
+*.pem
+.env
+.env.*
+
+# ---- Lambda Build Artefacts ----
+Lambda/lambda.zip
+Lambda/out.json
+Lambda/cert.json
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# ---- OS & IDE ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

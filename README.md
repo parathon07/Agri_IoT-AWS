@@ -393,12 +393,4 @@ aws iot delete-thing --thing-name agri-sim-001
 
 ---
 
-## 📝 License
 
-This project is developed for educational and research purposes.
-
----
-
-<p align="center">
-  Built with ☁️ on <strong>AWS</strong> | Developed by <strong>Parth</strong>
-</p>
